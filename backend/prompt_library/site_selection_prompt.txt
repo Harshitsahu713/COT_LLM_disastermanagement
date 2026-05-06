@@ -1,0 +1,3 @@
+Perform site suitability analysis for urban development.
+Consider slope < 10 degrees, land use = barren, distance to roads < 2km.
+Output a GeoJSON map with suitable sites.

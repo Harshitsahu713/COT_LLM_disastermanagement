@@ -1,0 +1,3 @@
+Perform flood mapping using DEM and catchment data.
+Identify low-lying regions with high flood potential.
+Output should be a GeoJSON file showing flood risk zones.

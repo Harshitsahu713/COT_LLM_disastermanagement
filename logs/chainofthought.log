@@ -1,0 +1,18 @@
+2025-11-12 03:34:53 - ChainOfThought - ERROR - Error in chain-of-thought: process_geodata() takes 1 positional argument but 2 were given
+2025-11-12 04:21:39 - ChainOfThought - INFO - ANALYSIS START: query length=134
+2025-11-12 04:21:39 - ChainOfThought - ERROR - Error in analysis: process_geodata() takes 1 positional argument but 2 were given
+2025-11-12 04:24:51 - ChainOfThought - INFO - Received query: Predict flood-prone regions using elevation and rainfall data in coastal India.
+
+2025-11-12 04:24:59 - ChainOfThought - INFO - Generated reasoning from model
+2025-11-12 04:25:06 - ChainOfThought - INFO - Generated summary output
+2025-11-12 04:26:09 - ChainOfThought - INFO - Received query: Explain how AI can predict natural disasters from climate data.
+2025-11-12 04:26:17 - ChainOfThought - INFO - Generated reasoning from model
+2025-11-12 04:26:22 - ChainOfThought - INFO - Generated summary output
+2025-11-12 04:53:31 - ChainOfThought - INFO - Received query: “Explain how AI can predict natural disasters from climate data”
+2025-11-12 04:58:07 - ChainOfThought - INFO - Received query: Explain how AI can predict natural disasters from climate data
+2025-11-12 04:59:49 - ChainOfThought - INFO - Received query: Predict flood-prone regions using rainfall, elevation, and soil moisture data in Assam.
+2025-11-12 10:11:17 - ChainOfThought - INFO - Received query: Explain how AI can predict natural disasters from climate data.
+2025-11-12 10:13:23 - ChainOfThought - INFO - Received query: Ewhat the weather in next two days in rajasthan
+2025-11-12 10:14:13 - ChainOfThought - INFO - Received query: Ewhat the weather in next two days in rajasthan jaipur
+
+2025-11-12 12:15:21 - ChainOfThought - INFO - Received query: Analyze the relationship between fault-line density and earthquake frequency in North India.

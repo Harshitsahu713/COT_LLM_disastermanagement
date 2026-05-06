@@ -1,0 +1,3 @@
+2025-11-12 04:49:07 - BackendMain - INFO - Received query: Explain how AI can predict natural disasters from climate data.
+2025-11-12 04:49:07 - BackendMain - ERROR - Error in analysis: analyze_query_with_chain_of_thought() got an unexpected keyword argument 'vector_path'
+2025-11-12 04:53:31 - BackendMain - INFO - Received query: “Explain how AI can predict natural disasters from climate data”
